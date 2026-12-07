@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name">يورو فلاي</string>
+  <string name="app_name">Eurofly AR</string>
   <string name="dev_credit">تم إنشاء هذه اللعبة بواسطة محمد شعبان وتفكير حسن عواد</string>
   <string name="telegram_url">https://t.me/gaemmedo</string>
 </resources>
