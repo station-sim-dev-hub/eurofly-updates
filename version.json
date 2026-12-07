@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/eurofly-updates/main/EuroflyAR-0.1.apk",
+  "sha256": "8bb930a35e0d0eeaefa45d896142d1c600d80c429215b31fff3a39d7fcb686d4",
+  "notes": "أول نسخة: تدريب صوتي كامل، وشغل المطار بخمس محطات (التذاكر، الجوازات، الجمارك، تجهيز المسافرين، استقبال الطيارات)، وإعدادات فيها صوت الطيارات وصوت خلفية المطار كل واحد لوحده، وقائمة مطور."
+}
