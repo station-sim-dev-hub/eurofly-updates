@@ -30,7 +30,7 @@ import java.util.Random;
 
 public class MainActivity extends Activity {
 
-    public static final int VERSION_CODE = 2;
+    public static final int VERSION_CODE = 3;
     public static final String TELEGRAM_URL = "https://t.me/gaemmedo";
 
     private static final int TASKS_PER_SHIFT = 12;
@@ -275,6 +275,9 @@ public class MainActivity extends Activity {
         if (station instanceof AircraftStation) {
             sfx.play("door_latch");
             sfx.startEngine("eng_turbofan");
+        } else if (station instanceof BoardingStation) {
+            sfx.play("bus");
+            sfx.startAmbience("amb_terminal");
         } else {
             sfx.play("chime_pa");
             sfx.startAmbience("amb_terminal");
@@ -357,7 +360,7 @@ public class MainActivity extends Activity {
         addBody("قائمة الفحص قبل الإقلاع. نفّذ الخطوات الثلاث كلها.");
         Button fuel = addButton(checkLabel("فحص الوقود", checklistFuel), () -> {
             checklistFuel = true;
-            sfx.play("ui_ok");
+            sfx.play("fuel_truck");
             say("تم فحص الوقود.");
             showChecklist();
         });
@@ -503,6 +506,7 @@ public class MainActivity extends Activity {
 
     private void weatherEvent() {
         if (screen != Screen.FLIGHT) return;
+        sfx.play("tower_radio");
         clear();
         addTitle("اضطراب جوي");
         addBody("هناك اضطراب أمام الطائرة. ماذا تفعل؟");
@@ -706,6 +710,7 @@ public class MainActivity extends Activity {
             say("جارٍ فحص التحديثات.");
             checkForUpdates();
         });
+        addBody("المؤثرات الصوتية من Freesound بترخيص CC0");
         addButton("رجوع", this::showMenu);
         say("قائمة المطور. " + getString(R.string.dev_credit));
     }

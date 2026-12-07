@@ -1,0 +1,210 @@
+EUROFLY AR - REAL AIRPORT SOUND EFFECTS - LICENSE
+================================================================
+
+All 18 audio files in this folder are released under CC0 1.0 Universal
+(Public Domain Dedication): https://creativecommons.org/publicdomain/zero/1.0/
+
+That means: commercial use allowed, redistribution allowed, modification
+allowed, and NO attribution is required. The author names below are listed
+as a courtesy and for provenance.
+
+No sound in this folder comes from the Eurofly game or from any other game.
+Every file is a real field recording made by a human, published on Freesound.
+
+Technical: mono, 48 kHz, Opus in .ogg, loudness-normalised to about -18 LUFS,
+short fades added, trimmed to game-ready length. The underlying recordings
+were taken from the publicly streamed HQ preview MP3 of each Freesound sound
+page (downloading the original WAV/FLAC needs a Freesound login); the audio
+itself was not replaced or synthesised.
+
+================================================================
+
+1) 1. Airport terminal ambience / دخلول صالة المطار (همهمة هادية)
+    file      : 01_airport_terminal_ambience.ogg
+    duration  : 30.01 s    size: 319 KB
+    source    : Quiet airport terminal.flac by jrosin
+    author    : jrosin (Freesound user: jrosin)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/jrosin/sounds/210786/
+    audio url : https://cdn.freesound.org/previews/210/210786_2713464-hq.mp3
+    recorded  : A general atmosphere of Tallinn Lennart Meri airport. Not very many people around there. Recorded with SoundProffessionals MS-BMC3 binaural microphones with Zoom H1 Recorder on 15.07.2013 around 14:00
+
+2) 2. Real airport PA announcement (English) / إعلان مطار حقيقي
+    file      : 02_airport_announcement.ogg
+    duration  : 16.71 s    size: 182 KB
+    source    : ESCALATOR AUTOMATIC ANNOUNCEMENT IN LAX AIRPORT by _CAZAPROD_
+    author    : _CAZAPROD_ (Freesound user: _CAZAPROD_)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/_CAZAPROD_/sounds/432061/
+    audio url : https://cdn.freesound.org/previews/432/432061_5775999-hq.mp3
+    recorded  : The robotic voice of the escalator wich do an repetitive announcement about security, in LAX airport, Los Angeles CA. Recorded with an iPhone 6. this sound is offered by www.cazaprod.com
+
+3) 2b. Real gate boarding call excerpt / نداء بوابة صعود
+    file      : 02b_gate_boarding_call.ogg
+    duration  : 30.01 s    size: 340 KB
+    source    : London Gatwick Airport Boarding Call PA Announcements and Ambience by Liam125
+    author    : Liam125 (Freesound user: Liam125)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/Liam125/sounds/159719/
+    audio url : https://cdn.freesound.org/previews/159/159719_792551-hq.mp3
+    recorded  : Recorded at London Gatwick Airport at Gate 24, South Terminal.
+
+4) 3. Ticket printer / طابعة تذكرة
+    file      : 03_ticket_printer.ogg
+    duration  : 7.81 s    size: 87 KB
+    source    : receipt printing.wav by 13F_Panska_Tlolkova_Matilda
+    author    : 13F_Panska_Tlolkova_Matilda (Freesound user: 13F_Panska_Tlolkova_Matilda)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/13F_Panska_Tlolkova_Matilda/sounds/378331/
+    audio url : https://cdn.freesound.org/previews/378/378331_7015597-hq.mp3
+
+5) 4. Passport stamp / ختم جوازات
+    file      : 04_passport_stamp.ogg
+    duration  : 4.91 s    size: 59 KB
+    source    : stamp_4presses_paper.wav / Old mechanical stamp, pressing four times, paper hits by Mihacappy
+    author    : Mihacappy (Freesound user: Mihacappy)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/Mihacappy/sounds/814249/
+    audio url : https://cdn.freesound.org/previews/814/814249_10594370-hq.mp3
+    recorded  : A variation of another sound, in this one i've added some aggressive paper rustling/flipping for dramatic stamping sound. Good for "approved" sort of action in a videogame when clicking, say, on someone's passport or doc
+
+6) 5. Barcode scanner beep / ماسح باركود
+    file      : 05_scanner_beep.ogg
+    duration  : 0.21 s    size: 3 KB
+    source    : scanner beep.wav by kalisemorrison
+    author    : kalisemorrison (Freesound user: kalisemorrison)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/kalisemorrison/sounds/202530/
+    audio url : https://cdn.freesound.org/previews/202/202530_3770352-hq.mp3
+    recorded  : Bar-code scanner beep
+
+7) 6. Baggage carousel / سير الشنط
+    file      : 06_baggage_carousel.ogg
+    duration  : 25.01 s    size: 299 KB
+    source    : airport terminal baggage carousel.flac by cognito perceptu
+    author    : cognito perceptum (Freesound user: cognito_perceptum)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/cognito%20perceptu/sounds/32687/
+    audio url : https://cdn.freesound.org/previews/32/32687_57789-hq.mp3
+
+8) 7. Suitcase wheels on airport floor / عجلات شنطة
+    file      : 07_suitcase_wheels.ogg
+    duration  : 20.01 s    size: 319 KB
+    source    : Luggage wheels in airport.wav by C-V
+    author    : C-V (Freesound user: C-V)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/C-V/sounds/704950/
+    audio url : https://cdn.freesound.org/previews/704/704950_8956746-hq.mp3
+    recorded  : Recording I made with a Zoom H6 hanging off of my luggage bag as I dragged it over the brick floors at the Albuquerque Sunport (Airport). A few escalator rides in the process were recorded as well.
+
+9) 8. Airport sliding gate doors / أبواب البوابة
+    file      : 08_gate_door.ogg
+    duration  : 20.01 s    size: 212 KB
+    source    : autoslidingdoors.aiff by klangfabrik
+    author    : klangfabrik (Freesound user: klangfabrik)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/klangfabrik/sounds/128650/
+    audio url : https://cdn.freesound.org/previews/128/128650_181941-hq.mp3
+    recorded  : Medium shot perspective, automated sliding doors at airport. Open and close twice. Moderate background noise.
+
+10) 9. Jet engine start / تشغيل محرك نفاث
+    file      : 09_jet_engine_start.ogg
+    duration  : 27.91 s    size: 296 KB
+    source    : R02-42-Jet Start Up.wav by craigsmith
+    author    : craigsmith (Freesound user: craigsmith)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/craigsmith/sounds/479490/
+    audio url : https://cdn.freesound.org/previews/479/479490_2524442-hq.mp3
+    recorded  : Plane coming from distance, increasing in volume. Then click of switch and the jet engine starts up. These are high-quality copies of Hollywood original optical and mag effects from the 1930s through the '60s, transferre
+
+11) 9b. Turboprop engine start / تشغيل محرك توربوبروب
+    file      : 09b_turboprop_engine_start.ogg
+    duration  : 30.01 s    size: 321 KB
+    source    : G06-16_C-47 2 Engine Prop Int Start and Idle.wav by craigsmith
+    author    : craigsmith (Freesound user: craigsmith)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/craigsmith/sounds/437835/
+    audio url : https://cdn.freesound.org/previews/437/437835_2524442-hq.mp3
+    recorded  : C-47 Two engine propeller plane Starts, idles. Interior cockpit perspective. These are high-quality copies of Hollywood original optical and mag effects from the 1930s through the '60s, transferred to full-track tape by 
+
+12) 10. Takeoff / إقلاع
+    file      : 10_takeoff.ogg
+    duration  : 25.01 s    size: 285 KB
+    source    : Boeing 737-700 takeoff.wav by Bryce835
+    author    : Bryce835 (Freesound user: Bryce835)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/Bryce835/sounds/608803/
+    audio url : https://cdn.freesound.org/previews/608/608803_8779949-hq.mp3
+    recorded  : A Boeing airplane taking off on November 12 from Fort Myers airport to Columbus Ohio. I thought this would be a good recording for freesound, so I thought I'd upload it. You can also hear other background noise such as p
+
+13) 10b. Landing / هبوط
+    file      : 10b_landing.ogg
+    duration  : 16.71 s    size: 171 KB
+    source    : airplane landing by wshintani
+    author    : wshintani (Freesound user: wshintani)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/wshintani/sounds/166205/
+    audio url : https://cdn.freesound.org/previews/166/166205_1321570-hq.mp3
+    recorded  : Sound of an airplane landing just above my head at Dubai International airport
+
+14) 11. Cabin interior in flight / داخل الكابينة أثناء الطيران
+    file      : 11_cabin_inflight.ogg
+    duration  : 30.01 s    size: 317 KB
+    source    : Airplane cabin ambience / atmosphere Airbus A330-300 by FillSoko
+    author    : FillSoko (Freesound user: FillSoko)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/FillSoko/sounds/456092/
+    audio url : https://cdn.freesound.org/previews/456/456092_3025911-hq.mp3
+    recorded  : Airplane cabin ambience / atmosphere Airbus A330-300
+
+15) 12. Alarm / siren / إنذار أمان
+    file      : 12_alarm.ogg
+    duration  : 6.51 s    size: 97 KB
+    source    : Fire Alarm by simonjeffery13
+    author    : simonjeffery13 (Freesound user: simonjeffery13)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/simonjeffery13/sounds/792484/
+    audio url : https://cdn.freesound.org/previews/792/792484_1326393-hq.mp3
+    recorded  : Every Friday at 4pm, the fire alarm sounds. This time, I was ready for it! Recorded with a Zoom H8.
+
+16) 13. Passenger transfer bus / باص نقل ركاب
+    file      : 13_transfer_bus.ogg
+    duration  : 25.01 s    size: 270 KB
+    source    : InsideBus.wav by ViaTorci
+    author    : ViaTorci (Freesound user: ViaTorci)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/ViaTorci/sounds/66792/
+    audio url : https://cdn.freesound.org/previews/66/66792_935297-hq.mp3
+    recorded  : The interior sound of a bus loading up with passengers, driving, and then passengers disembarking.
+
+17) 14. Diesel ground vehicle idling (fuel truck) / شاحنة وقود ومعدات أرضية
+    file      : 14_fuel_truck.ogg
+    duration  : 20.01 s    size: 269 KB
+    source    : Diesel Truck Idling Front.wav by ibirdfilm
+    author    : ibirdfilm (Freesound user: ibirdfilm)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/ibirdfilm/sounds/128160/
+    audio url : https://cdn.freesound.org/previews/128/128160_1372389-hq.mp3
+    recorded  : A diesel engine truck idling outside.
+
+18) 15. Tower / radio communication / راديو برج ولاسلكي
+    file      : 15_tower_radio.ogg
+    duration  : 20.01 s    size: 225 KB
+    source    : Military Plane Radio Chatter.flac by qubodup
+    author    : qubodup (Freesound user: qubodup)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/qubodup/sounds/182817/
+    audio url : https://cdn.freesound.org/previews/182/182817_71257-hq.mp3
+    recorded  : Communication between a bomber crew and flight control before a lift-off. Extracted from a video ( http://img.youtube.com/vi/V10ym-zHIJI/2.jpg ) by a US Government agency, thus public domain. Find many more military soun
+
+================================================================
+NOT FOUND / NOTES
+
+- Arabic airport PA announcement in CC0: not found. Searched Freesound
+  (CC0 filter) and Wikimedia Commons; every Arabic airport announcement
+  found was CC BY-SA or had no free licence. Item 2 is therefore a real
+  English airport announcement (LAX), plus 2b, a real English gate
+  boarding call (London Gatwick, Gate 24).
+- Jet engine start and turboprop engine start are two separate files.
+- All files are real recordings. Nothing here was synthesised, and no
+  CC0 file was replaced with a made-up substitute.

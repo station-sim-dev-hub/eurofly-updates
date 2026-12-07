@@ -26,6 +26,7 @@ public final class Sfx {
             "amb_terminal", "amb_cabin", "chime_pa", "printer", "stamp", "beep_scan",
             "gate_ok", "footstep", "door_latch", "conveyor", "luggage_wheels", "flyover",
             "eng_turbofan", "eng_turboprop", "eng_spoolup", "touchdown",
+            "bus", "fuel_truck", "tower_radio",
             "ui_click", "ui_ok", "ui_error", "ui_alert"
     };
 
@@ -51,26 +52,10 @@ public final class Sfx {
 
     private int rawFor(String name) {
         switch (name) {
-            case "amb_terminal": return R.raw.amb_terminal;
-            case "chime_pa": return R.raw.chime_pa;
-            case "printer": return R.raw.printer;
-            case "stamp": return R.raw.stamp;
-            case "beep_scan": return R.raw.beep_scan;
-            case "gate_ok": return R.raw.gate_ok;
             case "footstep": return R.raw.footstep;
-            case "door_latch": return R.raw.door_latch;
-            case "conveyor": return R.raw.conveyor;
-            case "eng_turbofan": return R.raw.eng_turbofan;
-            case "eng_turboprop": return R.raw.eng_turboprop;
-            case "eng_spoolup": return R.raw.eng_spoolup;
             case "ui_click": return R.raw.ui_click;
             case "ui_ok": return R.raw.ui_ok;
             case "ui_error": return R.raw.ui_error;
-            case "ui_alert": return R.raw.ui_alert;
-            case "amb_cabin": return R.raw.amb_cabin;
-            case "luggage_wheels": return R.raw.luggage_wheels;
-            case "flyover": return R.raw.flyover;
-            case "touchdown": return R.raw.touchdown;
             default: return 0;
         }
     }
