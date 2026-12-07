@@ -197,6 +197,250 @@ itself was not replaced or synthesised.
     audio url : https://cdn.freesound.org/previews/182/182817_71257-hq.mp3
     recorded  : Communication between a bomber crew and flight control before a lift-off. Extracted from a video ( http://img.youtube.com/vi/V10ym-zHIJI/2.jpg ) by a US Government agency, thus public domain. Find many more military soun
 
+19) Flyover (approach, pass overhead, fly away) / طيارة بتقرب وتعدي من فوق وتبعد
+    file      : flyover.ogg
+    duration  : 25.01 s    size: 259 KB
+    source    : Jet landing flyover.wav by tbaucom
+    author    : tbaucom (Freesound user: tbaucom)
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/tbaucom/sounds/648468/
+    audio url : https://cdn.freesound.org/previews/648/648468_5876168-hq.mp3
+    recorded  : Commercial airliner flyover as it was landing on runway 15. Ted Steven't International Airport in Anchorage Alaska 23 Feb 2020
+
+
+================================================================
+
+BATCH 2 - CABIN CREW (دور المضيف الجوي)
+----------------------------------------------------------------
+
+Cough / كحة إنسان
+    file      : cough.ogg
+    duration  : 3.01 s    size: 36 KB
+    source    : Coughing 001.wav by frenkfurth
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/frenkfurth/sounds/650914/
+    audio url : https://cdn.freesound.org/previews/650/650914_13558226-hq.mp3
+    recorded  : Just my Coughing when I was sick
+
+First-aid bag zipper opening / سحاب شنطة إسعاف
+    file      : firstaid_zip.ogg
+    duration  : 2.01 s    size: 34 KB
+    source    : Ellie_Jackson_003_zipper.wav by ebj2231
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/ebj2231/sounds/615908/
+    audio url : https://cdn.freesound.org/previews/615/615908_13663560-hq.mp3
+    recorded  : opening bag
+
+Oxygen mask breathing hiss / فحيح قناع أكسجين
+    file      : oxygen.ogg
+    duration  : 4.01 s    size: 42 KB
+    source    : Home Nasal Oxygen Mask by Sadiquecat
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/Sadiquecat/sounds/823702/
+    audio url : https://cdn.freesound.org/previews/823/823702_5287430-hq.mp3
+    recorded  : Subject : A home nasal oxygen mask. Not the tubes kind but just a "face mask" kind. Date YMD : 2025 August 29 Location : Indoors, window open, Cote d'or France. Hardware : Zoom H2n Mono MS mode. Weath
+
+Tray being set down / صينية بتتحط
+    file      : tray.ogg
+    duration  : 2.01 s    size: 22 KB
+    source    : Setting down tray.m4a by frenchiefitz
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/frenchiefitz/sounds/644392/
+    audio url : https://cdn.freesound.org/previews/644/644392_13765892-hq.mp3
+    recorded  : Tray being set on leather ottoman. Recorded with RODE NT-1
+
+Water poured into a glass / مياه بتتسكب في كباية
+    file      : pour_water.ogg
+    duration  : 3.01 s    size: 55 KB
+    source    : Pouring water in a glass by DenysFontanarosa
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/DenysFontanarosa/sounds/579752/
+    audio url : https://cdn.freesound.org/previews/579/579752_329215-hq.mp3
+    recorded  : Pouring water in a glass. Nice water drop sound at the end. Close take.
+
+Cleaning spray on a surface / بخاخة تنضيف
+    file      : cleaning.ogg
+    duration  : 3.01 s    size: 44 KB
+    source    : Spray bottle.wav by santiagogra
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/santiagogra/sounds/533050/
+    audio url : https://cdn.freesound.org/previews/533/533050_11781670-hq.mp3
+    recorded  : A plastic spray bottle cleaning a surface
+
+Airplane seatbelt buckling / كبس حزام أمان
+    file      : seatbelt.ogg
+    duration  : 1.91 s    size: 21 KB
+    source    : 000106_0194S4_airplane tighten seatbelt.wav by ddaedalus
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/ddaedalus/sounds/418199/
+    audio url : https://cdn.freesound.org/previews/418/418199_1831797-hq.mp3
+    recorded  : Buckling airplane seatbelt. NTG-2, Tascam-DR60D
+
+Quick footsteps in a corridor / خطوات سريعة في ممر
+    file      : quick_steps.ogg
+    duration  : 4.01 s    size: 44 KB
+    source    : Footsteps_Quick.wav by georgisound
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/georgisound/sounds/368833/
+    audio url : https://cdn.freesound.org/previews/368/368833_6790631-hq.mp3
+    recorded  : Quick heeled footsteps through a hallway. Natural reverb.
+
+
+BATCH 2b - PRINTER / STAMP REPLACEMENT CANDIDATES (بدائل أوضح للطابعة والختم)
+----------------------------------------------------------------
+
+Printer option 1 - thermal receipt print and cut
+    file      : printer_alt1.ogg
+    duration  : 1.51 s    size: 19 KB
+    source    : Thermal Receipt Print & Cut by twisterad3
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/twisterad3/sounds/413838/
+    audio url : https://cdn.freesound.org/previews/413/413838_6795702-hq.mp3
+    recorded  : This sound is a thermal receipt printer printing and cutting the receipt.
+
+Printer option 2 - portable thermal printer
+    file      : printer_alt2.ogg
+    duration  : 3.01 s    size: 44 KB
+    source    : portable thermal printer by digital.arts.MA
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/digital.arts.MA/sounds/729049/
+    audio url : https://cdn.freesound.org/previews/729/729049_13854561-hq.mp3
+    recorded  : Recorded with a Rode Shotgun mic by Polina Masenina.
+
+Printer option 3 - thermal mini printer
+    file      : printer_alt3.ogg
+    duration  : 3.01 s    size: 33 KB
+    source    : Thermal Mini-Printer Printing by G.M_Isaac
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/G.M_Isaac/sounds/860261/
+    audio url : https://cdn.freesound.org/previews/860/860261_18954119-hq.mp3
+    recorded  : The sound of my cheap mini-printer bought from Temu printing a print testing image. (Recorded with my Intel Smart Sound mic, edited in Audacity)
+
+Stamp option 1 - traditional rubber stamp on paper
+    file      : stamp_alt1.ogg
+    duration  : 1.51 s    size: 16 KB
+    source    : traditional stamp.wav by I.fekry
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/I.fekry/sounds/470710/
+    audio url : https://cdn.freesound.org/previews/470/470710_9906084-hq.mp3
+    recorded  : a traditional rubber stamp free for all. Enjoy!
+
+Stamp option 2 - self-inking stamp
+    file      : stamp_alt2.ogg
+    duration  : 2.01 s    size: 25 KB
+    source    : es-stamp.wav by eddies2000
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/eddies2000/sounds/448474/
+    audio url : https://cdn.freesound.org/previews/448/448474_9090982-hq.mp3
+    recorded  : self inking stamp
+
+Stamp option 3 - rubber stamp, plastic body
+    file      : stamp_alt3.ogg
+    duration  : 2.01 s    size: 10 KB
+    source    : 17_stamp, rubber, plastic.wav by 15FPanska_KristynaHaupt
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/15FPanska_KristynaHaupt/sounds/461888/
+    audio url : https://cdn.freesound.org/previews/461/461888_9681967-hq.mp3
+    recorded  : stamp, rubber, plastic
+
+
+BATCH 3 - AIRCRAFT MAINTENANCE WORKSHOP (ورشة صيانة الطيارات)
+----------------------------------------------------------------
+
+Socket wrench turning / مفتاح ربط بيتلف
+    file      : wrench.ogg
+    duration  : 3.01 s    size: 41 KB
+    source    : wrench 01.wav by Anthousai
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/Anthousai/sounds/399012/
+    audio url : https://cdn.freesound.org/previews/399/399012_5923045-hq.mp3
+    recorded  : Twisting a socket wrench multiple times at varying speeds. Recorded with a Tascam DR-40.
+
+Ratchet wrench clicks / مفتاح سقاطة كليكات
+    file      : ratchet.ogg
+    duration  : 3.01 s    size: 44 KB
+    source    : Ratchet Wrench Slow Multiple by Rudmer_Rotteveel
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/Rudmer_Rotteveel/sounds/591528/
+    audio url : https://cdn.freesound.org/previews/591/591528_4921277-hq.mp3
+    recorded  : A socket wrench ratcheted at a slow speed. 2 more variations of this sound can be found in the same pack "Tools". Those are at an average and faster speed. CC0, so no need to give credit. If you want,
+
+Air impact wrench / مفتاح صدمة
+    file      : impact_wrench.ogg
+    duration  : 3.01 s    size: 42 KB
+    source    : Air Impact Wrench by sevenbsb
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/sevenbsb/sounds/349398/
+    audio url : https://cdn.freesound.org/previews/349/349398_6242013-hq.mp3
+    recorded  : Sound of an air impact wrench FORTGPRO-FG3200 recorded by SONY ICD-PX312
+
+Screwdriver turning a screw / مفك بيتلف مسمار
+    file      : screwdriver.ogg
+    duration  : 3.01 s    size: 40 KB
+    source    : lamborghini by TheStolenBattenberg
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/TheStolenBattenberg/sounds/641824/
+    audio url : https://cdn.freesound.org/previews/641/641824_13445393-hq.mp3
+    recorded  : This is a sound of me unscrewing a screw from my fictional, and invisible Lamborghini with a ratcheting screwdriver.
+
+Metal panel door opening / فتح لوحة معدنية
+    file      : panel_open.ogg
+    duration  : 3.01 s    size: 35 KB
+    source    : Metal door on Electrical Panel opening and closing. by Tom_Kaszuba
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/Tom_Kaszuba/sounds/658069/
+    audio url : https://cdn.freesound.org/previews/658/658069_11673893-hq.mp3
+    recorded  : This is the sound of the metal door on an electrical box being opened and closed. Recorded in stereo with a Sony PCM-D100.
+
+Air compressor / كومبريسور هواء
+    file      : air_compressor.ogg
+    duration  : 5.01 s    size: 77 KB
+    source    : air compressor.wav by aerror
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/aerror/sounds/328752/
+    audio url : https://cdn.freesound.org/previews/328/328752_2472895-hq.mp3
+    recorded  : short sample of an air compressor recorded with zoom h4n. recoding is unprocessed except normalising trimming
+
+Hammer tapping metal / طرق على معدن
+    file      : hammer_metal.ogg
+    duration  : 2.01 s    size: 25 KB
+    source    : tap hammer small piece of metal gentle hits.wav by kyles
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/kyles/sounds/450874/
+    audio url : https://cdn.freesound.org/previews/450/450874_612689-hq.mp3
+    recorded  : tap hammer small piece of metal gentle hits
+
+Small hangar ambience / خلفية هنجر هادية
+    file      : hangar.ogg
+    duration  : 18.01 s    size: 189 KB
+    source    : ambience_small hangar by michaelkroz
+    author    : Freesound user 
+    license   : Creative Commons 0 (CC0 1.0 Universal, no attribution required)
+    page      : https://freesound.org/people/michaelkroz/sounds/848926/
+    audio url : https://cdn.freesound.org/previews/848/848926_9246803-hq.mp3
+    recorded  : Composed of recordings from a big shopping mall (Mega Parnas). Some ventilation sounds, some escalator noise, a few people, distant music, almost empty space with light hum noise. 2 layers of same rec
+
 ================================================================
 NOT FOUND / NOTES
 

@@ -1,35 +1,52 @@
-أسماء ملفات الأصوات الثابتة في اللعبة
-=====================================
+أسماء ملفات الأصوات الثابتة في اللعبة — نسخة 0.4
+================================================
 
 اللعبة تحمّل الأصوات من هذا المجلد (assets/sounds) بالاسم، ولو الملف مش موجود
 ترجع للنسخة المدمجة في res/raw. يعني تبديل الصوت = تحط ملف بنفس الاسم هنا
 بصيغة .ogg أو .wav أو .mp3، من غير أي تعديل في الكود.
 
-المواصفات: مونو، 48 كيلوهرتز، Ogg Vorbis.
+المواصفات: مونو، 48 كيلوهرتز، Ogg. كل تفاصيل المصدر والمؤلف والرابط في LICENSE.txt.
 
-المصدر الحالي: 19 ملفًا تسجيلًا حقيقيًا CC0 من Freesound (تفاصيلها في LICENSE.txt)،
-و4 ملفات واجهة لسه مدمجة (footstep, ui_click, ui_ok, ui_error).
+قاعدة الصوت في 0.4: كل ملف معناه حدث واحد بس. مفيش نقرات أزرار إلكترونية،
+ومفيش أصوات ماكينات في مشهد مالوش لازمة، والخطأ والصح بيتقالوا كلام مش نغمات.
 
-1.  amb_terminal.ogg      همهمة صالة مطار هادية (لوب) — 01_airport_terminal_ambience
-2.  amb_cabin.ogg         خلفية كابينة هادية (لوب) — 11_cabin_inflight
-3.  chime_pa.ogg          إعلان مطار حقيقي — 02_airport_announcement
-4.  printer.ogg           طابعة تذكرة — 03_ticket_printer
-5.  stamp.ogg             ختم جوازات — 04_passport_stamp
-6.  beep_scan.ogg         بيب ماسح باركود — 05_scanner_beep
-7.  gate_ok.ogg           نداء صعود حقيقي — 02b_gate_boarding_call
-8.  footstep.ogg          خطوة (مدمج مؤقتًا — لا يوجد مقابل حقيقي)
-9.  door_latch.ogg        أبواب زجاج أوتوماتيك — 08_gate_door
-10. conveyor.ogg          سير حقائب (لوب) — 06_baggage_carousel
-11. luggage_wheels.ogg    عجلات حقيبة على الأرضية — 07_suitcase_wheels
-12. flyover.ogg           طائرة تمر فوق المطار — تسجيل CC0 مخصص
-13. eng_turbofan.ogg      محرك نفاث (لوب من 09_jet_engine_start)
-14. eng_turboprop.ogg     محرك توربيني مروحي (لوب من 09b_turboprop_engine_start)
-15. eng_spoolup.ogg       تشغيل المحرك — 09_jet_engine_start
-16. touchdown.ogg         هبوط على المدرج — 10b_landing
-17. bus.ogg               باص ركاب — 13_transfer_bus
-18. fuel_truck.ogg        شاحنة أرضية — 14_fuel_truck
-19. tower_radio.ogg       لاسلكي برج — 15_tower_radio
-20. ui_alert.ogg          إنذار — 12_alarm
-21. ui_click.ogg          ضغطة زر (مدمج مؤقتًا)
-22. ui_ok.ogg             تأكيد صحيح (مدمج مؤقتًا)
-23. ui_error.ogg          تنبيه خطأ (مدمج مؤقتًا)
+المطار
+1.  amb_terminal.ogg      همهمة صالة مطار (لوب) — 01_airport_terminal_ambience
+2.  chime_pa.ogg          إعلان مطار / نداء (حدث واحد: إعلان)
+3.  gate_ok.ogg           نداء صعود على البوابة
+4.  printer.ogg           طباعة تذكرة أو بطاقة صعود — printer_alt1
+5.  stamp.ogg             ختم جواز — stamp_alt1
+6.  footstep.ogg          خطوة عند دخول منطقة
+7.  door_latch.ogg        باب يُفتح أو يُقفل
+8.  luggage_wheels.ogg    عجلات حقيبة
+9.  tower_radio.ogg       لاسلكي البرج
+10. ui_alert.ogg          تنبيه قصير
+11. flyover.ogg           طائرة تمر فوق المطار
+
+الطائرة والطيران
+12. eng_turbofan.ogg      محرك نفاث (لوب، درجته تتبع السرعة)
+13. eng_turboprop.ogg     محرك توربيني مروحي (لوب)
+14. eng_spoolup.ogg       تشغيل المحرك
+15. touchdown.ogg         هبوط على المدرج
+16. amb_cabin.ogg         خلفية الكابينة (لوب، بتشتغل عند 0.35 من مستوى الخلفية)
+17. wind.ogg              هواء السرعة (لوب، بيعلو مع السرعة) — مشتق بفلتر من تسجيل الإقلاع الحقيقي
+
+المضيف الجوي
+18. seatbelt.ogg          كليك حزام الأمان
+19. crew_trolley.ogg      عربة/صينية الأكل — tray
+20. water_pour.ogg        صب مياه — pour_water
+21. cabin_clean.ogg       تنضيف المقصورة — cleaning
+22. aisle_run.ogg         جري في الممر — quick_steps
+23. first_aid_bag.ogg     فتح شنطة الإسعاف — firstaid_zip
+24. oxygen_mask.ogg       أكسجين — oxygen
+25. cough.ogg             كحة المسافر
+
+ورشة الصيانة
+26. hangar.ogg            خلفية الورشة (لوب)
+27. wrench.ogg            مفتاح ربط
+28. ratchet.ogg           مفتاح سقاطة
+29. impact_wrench.ogg     مفتاح صدمة
+30. screwdriver.ogg       مفك
+31. panel_open.ogg        فتح غطاء/لوحة
+32. air_compressor.ogg    كومبريسور هواء
+33. hammer_metal.ogg      طرق/تثبيت معدن
