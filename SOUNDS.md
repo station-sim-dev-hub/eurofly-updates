@@ -1,6 +1,6 @@
 # الأصوات — المصدر والترخيص
 
-## الوضع الحالي (نسخة 0.5)
+## الوضع الحالي (نسخة 0.5.1)
 
 - **62 ملف مؤثرات** في `src/assets/sounds` و**84 ملف جملة** في `src/assets/voice`.
 - كلهم **تسجيلات حقيقية CC0** من Freesound، مونو 48 كيلو، ما عدا:
@@ -17,7 +17,9 @@
   `flaps_motor`، `brake`.
 - مطار: `amb_crowd_terminal`، `conveyor_baggage`، `turnstile`، `tray_slide`،
   `scanner_xray`، `bag_zip`، `customs_zip`، `customs_rummage`، `customs_stamp`، `bin_drop`.
-- لاسلكي: `radio_ptt` قبل كل جملة برج، و`radio_static`.
+- لاسلكي: `radio_ptt` قبل كل جملة برج، و`radio_static` تحتها.
+- جمل البرج (`voice_tower_*`) بتمرّ على `tools/radio_filter.sh` قبل ما تدخل اللعبة:
+  highpass 320، lowpass 3000، ضغط، فبتطلع صوت لاسلكي.
 - متجر: `coin`، `cash_register`.
 
 ## اللي لسه ناقص (بدائل حقيقية، مش مصنّعة)
